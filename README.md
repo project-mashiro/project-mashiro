@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/project-mashiro?tab=repositories">
-    <img src="assets/orbit-shrine-live-dd47b2186568.svg" width="840" alt="Mashiro’s Orbit Shrine. A divine cat surrounded by floating GitHub activity satellites: annual contributions, monthly commits, and public repositories. Open Mashiro’s projects." />
+    <img src="assets/orbit-shrine-live-f92047e20ec3.svg" width="840" alt="Mashiro’s Orbit Shrine. A divine cat surrounded by floating GitHub activity satellites: annual contributions, monthly commits, and public repositories. Open Mashiro’s projects." />
   </a>
   <a href="https://x.com/fuffi_fufi">
     <img src="assets/shrine-os-artwork-credit.svg" width="840" alt="Mashiro character and emote artwork by @fuffi_fufi. Visit the artist on X." />
